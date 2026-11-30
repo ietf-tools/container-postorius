@@ -1,5 +1,5 @@
 mailmanclient @ git+https://gitlab.com/mailman/mailmanclient.git@6eb7f287c61f73ae7bd674a9187e1cca0e356bb5
-postorius @ git+https://gitlab.com/mailman/postorius.git@cfc63826a9b4e09c2de76212a43d3301dd4a3cf8
+postorius @ git+https://github.com/ietf-tools/postorius@82aed943db0eacdf22ebe18dbe82c393d8f87e68
 hyperkitty @ git+https://gitlab.com/mailman/hyperkitty.git@4d30a0cb1f48fec8f8f90d6e26dc508d09cda05f
 django-mailman3 @ git+https://gitlab.com/mailman/django-mailman3.git@44480ce3bf60fe57aa3231dfabca1554fc81a8e5
 whitenoise==6.11.0
